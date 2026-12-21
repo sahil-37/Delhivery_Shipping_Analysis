@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Last-mile daily operations</title>
+<style>
+:root{color-scheme:light;--page:#f9f9f9;--card:#fff;--ink:#191919;--ink2:#666;--grid:#e7e7e7;--axis:#c2c2c2;--line:rgba(11,11,11,.1);--s1:#257de0;--s2:#f47230;--s3:#00b894;--band:rgba(244,114,48,.16);--bad:#dc3c3d;--good:#0aac23}
+@media (prefers-color-scheme:dark){:root{color-scheme:dark;--page:#0b0b0b;--card:#191919;--ink:#efefef;--ink2:#9c9c9c;--grid:#303030;--axis:#474747;--line:rgba(255,255,255,.1);--s1:#338ced;--s2:#e76624;--s3:#00a888;--band:rgba(231,102,36,.22)}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--page);color:var(--ink);font:14px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:1180px;margin:0 auto;padding:24px 20px 56px}
+h1{font-size:22px;margin:0}h2{font-size:15px;margin:0}
+p{margin:0}.sub{color:var(--ink2)}
+.filters{display:flex;flex-wrap:wrap;gap:12px;margin:18px 0}
+label{display:flex;align-items:center;gap:8px;color:var(--ink2)}
+select,button{font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--axis);border-radius:6px;padding:6px 10px}
+button{cursor:pointer}button:hover{border-color:var(--ink2)}
+:focus-visible{outline:2px solid var(--s1);outline-offset:2px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;min-width:0}
+.tile .v{font-size:28px;font-weight:600;margin:2px 0}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px}.wide{grid-column:1/-1}
+@media (max-width:800px){.grid{grid-template-columns:1fr}}
+.top{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;margin-bottom:8px}
+.top button{font-size:12px;padding:3px 8px;white-space:nowrap}
+.legend{display:flex;flex-wrap:wrap;gap:14px;color:var(--ink2);font-size:12.5px;margin-bottom:4px}
+.legend i{display:inline-block;width:16px;height:0;border-top:2px solid;margin-right:6px;vertical-align:middle}
+.legend i.b{height:10px;border:0;background:var(--band)}
+svg{display:block;width:100%;height:auto}svg text{fill:var(--ink2);font-size:12px}
+.scroll{overflow-x:auto}.tall{max-height:420px;overflow:auto}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
+th,td{text-align:right;padding:6px 10px;border-bottom:1px solid var(--grid);white-space:nowrap}
+th{color:var(--ink2);font-weight:500;position:sticky;top:0;background:var(--card)}
+th:first-child,td:first-child,.l{text-align:left}
+tr.total td{font-weight:600}
+.tip{position:fixed;pointer-events:none;background:var(--card);color:var(--ink);border:1px solid var(--axis);border-radius:8px;padding:8px 10px;font-size:12.5px;box-shadow:0 4px 14px rgba(0,0,0,.14);z-index:9;display:none}
+.tip b{font-variant-numeric:tabular-nums}.tip i{display:inline-block;width:12px;border-top:2px solid;margin-right:6px;vertical-align:middle}
+.tip span{color:var(--ink2);margin-left:6px}
+footer{margin-top:20px;color:var(--ink2);font-size:12.5px;max-width:80ch}
+</style>
+</head>
+<body>
+<main>
+<h1>Last-mile daily operations</h1>
+<p class="sub" id="asof"></p>
+<div class="filters">
+<label>Period <select id="period"><option value="14">Last 14 days</option><option value="28" selected>Last 28 days</option><option value="84">Last 12 weeks</option></select></label>
+<label>City <select id="city"></select></label>
+</div>
+<section class="tiles" id="tiles" aria-label="Key figures"></section>
+<section class="grid">
+<div class="card wide" id="c-volume"></div>
+<div class="card" id="c-load"></div>
+<div class="card" id="c-speed"></div>
+<div class="card wide"><div class="top"><div><h2>Next 7 days: couriers to schedule</h2><p class="sub">Region couriers plus floaters, from the staffing planner</p></div></div><div class="scroll" id="next"></div></div>
+<div class="card wide"><div class="top"><div><h2>Driver supply over the next four weeks</h2><p class="sub">Couriers who must join to staff next week's volume after normal attrition</p></div></div><div class="scroll" id="roster"></div></div>
+<div class="card wide"><div class="top"><div><h2>Regions to look at</h2><p class="sub">Stretched regions have high loads and long days compared with others in the same city. Slack regions have low loads and short days.</p></div><label>Show <select id="status"><option>Stretched</option><option>Slack</option><option>All</option></select></label></div><div class="tall" id="regions" tabindex="0"></div></div>
+</section>
+<footer>Data: LaDe-D by Cainiao (Apache 2.0), a sample of real deliveries in four Chinese cities, so counts are not full city fleets. Forecast comparisons cover regions with steady volume, about 98% of packages. Chongqing's packages per courier jumped on 13 October 2022, most likely because more packages were recorded from that day.</footer>
+</main>
+<div class="tip" id="tip"></div>
+<script id="data" type="application/json">__DATA__</script>
+<script>
+const D=JSON.parse(document.getElementById('data').textContent),$=id=>document.getElementById(id);
+const fmt=n=>Math.round(n).toLocaleString('en-US'),pct=(x,d=0)=>(x*100).toFixed(d)+'%',signed=x=>(x>0?'+':x<0?'\u2212':'')+Math.abs(x*100).toFixed(0)+'%';
+const dt=(s,o={day:'numeric',month:'short'})=>new Date(s+'T00:00').toLocaleDateString('en-GB',o);
+const el=(t,a={},...k)=>{const e=document.createElement(t);for(const[n,v]of Object.entries(a))n==='class'?e.className=v:n==='text'?e.textContent=v:e.setAttribute(n,v);e.append(...k);return e};
+const sv=(t,a={},txt)=>{const e=document.createElementNS('http://www.w3.org/2000/svg',t);for(const[n,v]of Object.entries(a))e.setAttribute(n,v);if(txt!=null)e.textContent=txt;return e};
+const tip=$('tip'),tables=new Set();
+D.cities.forEach(c=>$('city').append(el('option',{text:c})));$('city').prepend(el('option',{text:'All cities',value:''}));$('city').value='';
+$('asof').textContent='Latest day: '+dt(D.days.at(-1),{weekday:'long',day:'numeric',month:'long',year:'numeric'});
+const picked=()=>$('city').value?[$('city').value]:D.cities;
+const total=(k,a)=>D.days.slice(a).map((_,i)=>{let s=0;for(const c of picked()){const v=D.series[c][k][a+i];if(v==null)return null;s+=v}return s});
+function table(head,rows,left=1,totalRow=false){const t=el('table'),h=el('tr');head.forEach((x,i)=>h.append(el('th',{text:x,class:i<left?'l':'',scope:'col'})));t.append(el('thead',{},h));const b=el('tbody');rows.forEach((r,n)=>{const tr=el('tr',{class:totalRow&&n===rows.length-1?'total':''});r.forEach((x,i)=>tr.append(x instanceof Node?el('td',{class:i<left?'l':''},x):el('td',{text:x,class:i<left?'l':''})));b.append(tr)});t.append(b);return t}
+function step(max){const p=10**Math.floor(Math.log10(max/4));return[1,2,2.5,5,10].map(m=>m*p).find(s=>max/s<=5)}
+function chart(id,{title,sub,days,series,band,f,zero=true}){
+ const host=$(id);host.replaceChildren();
+ const btn=el('button',{type:'button',text:tables.has(id)?'Show chart':'Show table','aria-pressed':tables.has(id)});
+ btn.onclick=()=>{tables.has(id)?tables.delete(id):tables.add(id);draw();$(id).querySelector('button').focus()};
+ host.append(el('div',{class:'top'},el('div',{},el('h2',{text:title}),el('p',{class:'sub',text:sub})),btn));
+ if(tables.has(id)){host.append(el('div',{class:'tall',tabindex:0},table(['Day',...series.map(s=>s.name),...(band?['Range low','Range high']:[])],days.map((d,i)=>[dt(d),...series.map(s=>f(s.v[i])),...(band?[band.lo[i],band.hi[i]].map(x=>x==null?'\u2013':f(x)):[])]).reverse())));return}
+ if(series.length>1){const L=el('div',{class:'legend'});series.forEach(s=>L.append(el('span',{},el('i',{style:'border-color:var('+s.c+')'}),s.name)));if(band)L.append(el('span',{},el('i',{class:'b'}),'80% range'));host.append(L)}
+ const W=Math.max(300,host.clientWidth-34),H=W>700?270:210,m={l:46,r:12,t:10,b:26};
+ const all=series.flatMap(s=>s.v).concat(band?band.lo.concat(band.hi):[]).filter(v=>v!=null);let hi=Math.max(...all),lo=zero?0:Math.min(...all);
+ const st=step(hi-lo);hi=Math.ceil(hi/st)*st;lo=Math.floor(lo/st)*st;
+ const x=i=>m.l+i*(W-m.l-m.r)/(days.length-1),y=v=>m.t+(hi-v)*(H-m.t-m.b)/(hi-lo);
+ const svg=sv('svg',{viewBox:`0 0 ${W} ${H}`,role:'img',tabindex:0,'aria-label':title+'. Use left and right arrow keys to read values, or show the table.'});
+ for(let v=lo;v<=hi+1e-9;v+=st){svg.append(sv('line',{x1:m.l,x2:W-m.r,y1:y(v),y2:y(v),stroke:v===lo?'var(--axis)':'var(--grid)'}));svg.append(sv('text',{x:m.l-8,y:y(v)+4,'text-anchor':'end'},f(v,true)))}
+ const n=Math.max(1,Math.ceil(days.length/(W>700?8:3.5)));days.forEach((d,i)=>{if((days.length-1-i)%n===0)svg.append(sv('text',{x:x(i),y:H-6,'text-anchor':i===days.length-1?'end':'middle'},dt(d)))});
+ if(band){let up='',dn='';days.forEach((_,i)=>{if(band.lo[i]!=null){up+=`${up?'L':'M'}${x(i)},${y(band.hi[i])}`;dn=`L${x(i)},${y(band.lo[i])}`+dn}});if(up)svg.append(sv('path',{d:up+dn+'Z',fill:'var(--band)'}))}
+ series.forEach(s=>{let p='',pen=false;s.v.forEach((v,i)=>{if(v==null){pen=false;return}p+=`${pen?'L':'M'}${x(i)},${y(v)}`;pen=true});svg.append(sv('path',{d:p,fill:'none',stroke:`var(${s.c})`,'stroke-width':2,'stroke-linejoin':'round'}))});
+ const cross=sv('line',{y1:m.t,y2:H-m.b,stroke:'var(--ink2)',visibility:'hidden'}),dots=series.map(s=>sv('circle',{r:4,fill:`var(${s.c})`,stroke:'var(--card)','stroke-width':2,visibility:'hidden'}));svg.append(cross,...dots);
+ let at=days.length-1;
+ const show=i=>{at=i;const r=svg.getBoundingClientRect(),k=r.width/W;cross.setAttribute('x1',x(i));cross.setAttribute('x2',x(i));cross.setAttribute('visibility','visible');
+  dots.forEach((c,j)=>{const v=series[j].v[i];c.setAttribute('visibility',v==null?'hidden':'visible');if(v!=null){c.setAttribute('cx',x(i));c.setAttribute('cy',y(v))}});
+  tip.replaceChildren(el('div',{class:'sub',text:dt(days[i],{weekday:'short',day:'numeric',month:'short'})}));series.forEach(s=>tip.append(el('div',{},el('i',{style:`border-color:var(${s.c})`}),el('b',{text:s.v[i]==null?'\u2013':f(s.v[i])}),el('span',{text:s.name}))));
+  if(band&&band.lo[i]!=null)tip.append(el('div',{},el('b',{text:f(band.lo[i])+' to '+f(band.hi[i])}),el('span',{text:'80% range'})));
+  tip.style.display='block';const w=tip.offsetWidth,px=r.left+x(i)*k;tip.style.left=(px+w+20>innerWidth?px-w-12:px+12)+'px';tip.style.top=Math.max(8,r.top+10)+'px'};
+ const hide=()=>{tip.style.display='none';[cross,...dots].forEach(e=>e.setAttribute('visibility','hidden'))};
+ svg.onpointermove=e=>{const r=svg.getBoundingClientRect(),i=Math.round(((e.clientX-r.left)*W/r.width-m.l)/(W-m.l-m.r)*(days.length-1));show(Math.min(days.length-1,Math.max(0,i)))};
+ svg.onpointerleave=hide;svg.onblur=hide;svg.onfocus=()=>{if(svg.matches(':focus-visible'))show(at)};
+ svg.onkeydown=e=>{const d={ArrowLeft:-1,ArrowRight:1}[e.key];if(d){e.preventDefault();show(Math.min(days.length-1,Math.max(0,at+d)))}else if(e.key==='Escape')hide()};
+ host.append(svg)}
+function draw(){
+ tip.style.display='none';const n=+$('period').value,a=D.days.length-n,days=D.days.slice(a),one=picked().length===1;
+ const act=total('actual',a),wk=total('weekly',a),dy=total('daily',a),all=total('all',a),co=total('couriers',a),h4=total('in4h',a),div=(p,q)=>p.map((v,i)=>v/q[i]);
+ const err=p=>{let e=0,s=0;for(const c of picked())D.series[c].actual.slice(a).forEach((v,i)=>{e+=Math.abs(D.series[c][p][a+i]-v);s+=v});return e/s};
+ const L=n-1,load=div(all,co),fast=div(h4,all),mean=(p,q)=>p.reduce((x,y)=>x+y)/q.reduce((x,y)=>x+y);
+ const span=$('period').selectedOptions[0].text.toLowerCase();
+ $('tiles').replaceChildren(...[
+  ['Packages, latest day',fmt(act[L]),signed(act[L]/dy[L]-1)+' vs next-day forecast'],
+  ['Weekly plan error',pct(err('weekly'),1),'Next-day update: '+pct(err('daily'),1)+', '+span],
+  ['Couriers, latest day',fmt(co[L]),signed(co[L]/co[L-7]-1)+' vs same day last week'],
+  ['Packages per courier',load[L].toFixed(1),'Average '+mean(all,co).toFixed(1)+', '+span],
+  ['Delivered within 4 hours',pct(fast[L],1),'Average '+pct(mean(h4,all),1)+', '+span]].map(([k,v,s])=>el('div',{class:'card tile'},el('p',{class:'sub',text:k}),el('p',{class:'v',text:v}),el('p',{class:'sub',text:s}))));
+ const k=(v,ax)=>ax&&v>=1000?(v/1000)+'k':fmt(v);
+ chart('c-volume',{title:'Packages: actual vs forecast',sub:one?'The range shows where 80% of past weekly plans landed':'Choose a city to see the forecast range',days,f:k,series:[{name:'Actual',v:act,c:'--s1'},{name:'Weekly plan',v:wk,c:'--s2'},{name:'Next-day update',v:dy,c:'--s3'}],band:one?{lo:total('lo',a),hi:total('hi',a)}:null});
+ chart('c-load',{title:'Packages per courier',sub:'Average across couriers working that day',days,f:(v,ax)=>ax?String(+v.toFixed(1)):v.toFixed(1),series:[{name:'Packages per courier',v:load,c:'--s1'}]});
+ chart('c-speed',{title:'Delivered within 4 hours',sub:'Share of packages, from acceptance to delivery (axis does not start at zero)',days,zero:false,f:(v,ax)=>pct(v,ax?0:1),series:[{name:'Delivered within 4 hours',v:fast,c:'--s1'}]});
+ const P=picked(),sum=v=>v.reduce((x,y)=>x+y,0),rows=P.map(c=>[c,...D.next.couriers[c].map(fmt),fmt(sum(D.next.couriers[c])),fmt(sum(D.next.packages[c]))]);
+ if(!one)rows.push(['Total',...D.next.days.map((_,i)=>fmt(sum(P.map(c=>D.next.couriers[c][i])))),fmt(sum(P.map(c=>sum(D.next.couriers[c])))),fmt(sum(P.map(c=>sum(D.next.packages[c]))))]);
+ $('next').replaceChildren(table(['City',...D.next.days.map(d=>dt(d,{weekday:'short',day:'numeric',month:'short'})),'Courier-days','Packages'],rows,1,!one));
+ const K=['needed','now','leave','joiners'],rr=P.map(c=>[c,...K.map(q=>fmt(D.roster[c][q]))]);if(!one)rr.push(['Total',...K.map(q=>fmt(sum(P.map(c=>D.roster[c][q]))))]);
+ $('roster').replaceChildren(table(['City','Couriers needed','Regulars now','Expected to leave','Joiners needed'],rr,1,!one));regions()}
+function regions(){const s=$('status').value,mark={Stretched:'\u25B2',Slack:'\u25BC',Typical:'\u25CF'};
+ const r=D.regions.filter(x=>picked().includes(x.city)&&(s==='All'||x.status===s)).sort((p,q)=>s==='Slack'?p.hours-q.hours:q.hours-p.hours);
+ $('regions').replaceChildren(r.length?table(['Region','Zone','Status','Hours per courier','Packages per courier','Couriers a day','Latest day','Forecast','Gap'],r.map(x=>[x.city+' '+x.region,x.zone,mark[x.status]+' '+x.status,x.hours.toFixed(1),x.load.toFixed(1),x.couriers.toFixed(1),x.actual==null?'\u2013':fmt(x.actual),x.forecast==null?'\u2013':fmt(x.forecast),x.forecast?signed(x.actual/x.forecast-1):'\u2013']),3):el('p',{class:'sub',text:'No regions match.'}))}
+$('period').onchange=$('city').onchange=draw;$('status').onchange=regions;let rz;addEventListener('resize',()=>{clearTimeout(rz);rz=setTimeout(draw,120)});draw();
+</script>
+</body>
+</html>

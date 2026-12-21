@@ -1,0 +1,31 @@
+timing,method,"region, daily","city, daily","city, weekly",bias,weeks,cities
+weekly,Same day last week,20.5,14.308,10.732,-1.6707,validation,all
+weekly,Average of last 7 days,17.046,12.527,10.732,-1.6707,validation,all
+weekly,Smoothed level x weekday,15.95,10.47,6.4919,-1.8934,validation,all
+weekly,Gradient boosting,16.14,11.051,8.1205,-3.1673,validation,all
+weekly,Blend,15.506,10.068,6.5391,-2.5303,validation,all
+daily,Same day last week,20.5,14.308,10.732,-1.6707,validation,all
+daily,Average of last 7 days,14.432,10.045,5.6323,-1.1193,validation,all
+daily,Smoothed level x weekday,13.5,9.0721,1.909,-0.57316,validation,all
+daily,Gradient boosting,13.244,8.656,4.7471,-0.85697,validation,all
+daily,Blend,12.78,8.0844,2.9884,-0.71507,validation,all
+weekly,Same day last week,21.658,14.965,9.9703,-7.148,test,all
+weekly,Average of last 7 days,17.783,12.097,9.9703,-7.148,test,all
+weekly,Smoothed level x weekday,16.469,10.565,6.8235,-4.6491,test,all
+weekly,Gradient boosting,17.806,12.653,9.2586,-6.1891,test,all
+weekly,Blend,16.683,11.312,7.7339,-5.4191,test,all
+daily,Same day last week,21.658,14.965,9.9703,-7.148,test,all
+daily,Average of last 7 days,15.475,10.546,4.7667,-3.4004,test,all
+daily,Smoothed level x weekday,13.604,9.0947,1.8085,-0.79972,test,all
+daily,Gradient boosting,14.043,9.6275,5.0947,-2.2217,test,all
+daily,Blend,13.299,8.6657,3.2527,-1.5107,test,all
+weekly,Same day last week,19.715,13.021,7.9679,-4.6286,test,without Chongqing
+weekly,Average of last 7 days,15.868,10.419,7.9679,-4.6286,test,without Chongqing
+weekly,Smoothed level x weekday,14.927,9.0945,6.0591,-3.8963,test,without Chongqing
+weekly,Gradient boosting,15.124,9.7175,6.5758,-2.6348,test,without Chongqing
+weekly,Blend,14.744,9.3121,6.0671,-3.2656,test,without Chongqing
+daily,Same day last week,19.715,13.021,7.9679,-4.6286,test,without Chongqing
+daily,Average of last 7 days,14.443,9.7205,3.5231,-1.9414,test,without Chongqing
+daily,Smoothed level x weekday,12.758,8.4965,1.1634,-0.080449,test,without Chongqing
+daily,Gradient boosting,12.755,8.3606,3.5179,-0.70447,test,without Chongqing
+daily,Blend,12.271,7.8249,2.1031,-0.39246,test,without Chongqing

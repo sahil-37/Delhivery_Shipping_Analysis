@@ -1,0 +1,90 @@
+{
+  "data": {
+    "packages": 4514661,
+    "cities": 5,
+    "regions": 172,
+    "courier_days": 230315,
+    "multi_region_days_pct": 0.1567418535484011,
+    "volume_covered_by_backtest_pct": 97.86054396761624
+  },
+  "method": "Blend",
+  "smoothing_alpha": 0.6,
+  "test_starts": "2022-09-20",
+  "surge": {
+    "surge_city_days": 19,
+    "city_days": 168,
+    "wape_ordinary_days": 8.2798003117607,
+    "wape_surge_days": 27.027336921359158,
+    "range_hit_rate_pct": 82.14285714285714
+  },
+  "floater_share": 0.12,
+  "rule_on_test_weeks": {
+    "covered_pct": 96.68426059213779,
+    "courier_days": 44211.0,
+    "floaters_per_day": 119.83333333333333
+  },
+  "pressure_counts": {
+    "Typical": 102,
+    "Slack": 28,
+    "Stretched": 27
+  },
+  "pressure_persistence": {
+    "Slack": {
+      "Slack": 20,
+      "Stretched": 0,
+      "Typical": 10
+    },
+    "Stretched": {
+      "Slack": 0,
+      "Stretched": 12,
+      "Typical": 12
+    },
+    "Typical": {
+      "Slack": 8,
+      "Stretched": 12,
+      "Typical": 78
+    }
+  },
+  "next_week": {
+    "packages": {
+      "Shanghai": 79107.44004385157,
+      "Hangzhou": 81117.72759690674,
+      "Chongqing": 81896.4079526643,
+      "Yantai": 8503.957316573513
+    },
+    "roster": {
+      "Shanghai": {
+        "busiest_day": 540.0,
+        "needed": 598.0,
+        "now": 669.0,
+        "stay": 563.0,
+        "leave": 106.0,
+        "joiners": 35.0
+      },
+      "Hangzhou": {
+        "busiest_day": 514.0,
+        "needed": 555.0,
+        "now": 591.0,
+        "stay": 521.0,
+        "leave": 70.0,
+        "joiners": 34.0
+      },
+      "Chongqing": {
+        "busiest_day": 761.0,
+        "needed": 829.0,
+        "now": 715.0,
+        "stay": 628.0,
+        "leave": 87.0,
+        "joiners": 201.0
+      },
+      "Yantai": {
+        "busiest_day": 91.0,
+        "needed": 99.0,
+        "now": 103.0,
+        "stay": 94.0,
+        "leave": 9.0,
+        "joiners": 5.0
+      }
+    }
+  }
+}

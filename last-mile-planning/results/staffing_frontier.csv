@@ -1,0 +1,387 @@
+plan,buffer,courier_days,covered_pct,extra_pct,timing
+Repeat last week + region buffers,-0.3,29424,71.185,-27.439,weekly
+Repeat last week + region buffers,-0.28,30187,72.818,-25.558,weekly
+Repeat last week + region buffers,-0.26,30968,74.499,-23.632,weekly
+Repeat last week + region buffers,-0.24,31745,76.113,-21.716,weekly
+Repeat last week + region buffers,-0.22,32483,77.594,-19.896,weekly
+Repeat last week + region buffers,-0.2,33258,79.11,-17.984,weekly
+Repeat last week + region buffers,-0.18,34032,80.6,-16.076,weekly
+Repeat last week + region buffers,-0.16,34823,82.033,-14.125,weekly
+Repeat last week + region buffers,-0.14,35593,83.36,-12.226,weekly
+Repeat last week + region buffers,-0.12,36349,84.554,-10.362,weekly
+Repeat last week + region buffers,-0.1,37093,85.689,-8.5272,weekly
+Repeat last week + region buffers,-0.08,37874,86.832,-6.6012,weekly
+Repeat last week + region buffers,-0.06,38660,87.961,-4.6629,weekly
+Repeat last week + region buffers,-0.04,39450,88.954,-2.7147,weekly
+Repeat last week + region buffers,-0.02,40219,89.837,-0.81835,weekly
+Repeat last week + region buffers,2.7756e-16,40994,90.648,1.0928,weekly
+Repeat last week + region buffers,0.02,41785,91.479,3.0435,weekly
+Repeat last week + region buffers,0.04,42531,92.167,4.8831,weekly
+Repeat last week + region buffers,0.06,43292,92.813,6.7598,weekly
+Repeat last week + region buffers,0.08,44073,93.403,8.6858,weekly
+Repeat last week + region buffers,0.1,44841,93.917,10.58,weekly
+Repeat last week + region buffers,0.12,45632,94.414,12.53,weekly
+Repeat last week + region buffers,0.14,46366,94.882,14.34,weekly
+Repeat last week + region buffers,0.16,47139,95.265,16.247,weekly
+Repeat last week + region buffers,0.18,47933,95.682,18.205,weekly
+Repeat last week + region buffers,0.2,48716,96.024,20.136,weekly
+Repeat last week + region buffers,0.22,49490,96.329,22.044,weekly
+Repeat last week + region buffers,0.24,50253,96.612,23.926,weekly
+Repeat last week + region buffers,0.26,50982,96.841,25.724,weekly
+Repeat last week + region buffers,0.28,51793,97.086,27.724,weekly
+Repeat last week + region buffers,0.3,52539,97.276,29.563,weekly
+Repeat last week + region buffers,0.32,53340,97.478,31.539,weekly
+Repeat last week + region buffers,0.34,54137,97.693,33.504,weekly
+Repeat last week + region buffers,0.36,54869,97.859,35.309,weekly
+Repeat last week + region buffers,0.38,55652,98.042,37.24,weekly
+Repeat last week + region buffers,0.4,56466,98.167,39.247,weekly
+Repeat last week + region buffers,0.42,57206,98.275,41.072,weekly
+Repeat last week + region buffers,0.44,57996,98.398,43.02,weekly
+Repeat last week + region buffers,0.46,58732,98.512,44.835,weekly
+Repeat last week + region buffers,0.48,59512,98.614,46.759,weekly
+Repeat last week + region buffers,0.5,60269,98.69,48.626,weekly
+Repeat last week + region buffers,0.52,61073,98.778,50.608,weekly
+Repeat last week + region buffers,0.54,61858,98.867,52.544,weekly
+Repeat last week + region buffers,0.56,62591,98.926,54.352,weekly
+Repeat last week + region buffers,0.58,63358,99.004,56.243,weekly
+Repeat last week + region buffers,0.6,64147,99.073,58.189,weekly
+Repeat last week + region buffers,0.62,64892,99.119,60.026,weekly
+Repeat last week + region buffers,0.64,65706,99.156,62.034,weekly
+Repeat last week + region buffers,0.66,66491,99.214,63.969,weekly
+Repeat last week + region buffers,0.68,67255,99.25,65.853,weekly
+Repeat last week + region buffers,0.7,68019,99.3,67.738,weekly
+Repeat last week + region buffers,0.72,68787,99.341,69.631,weekly
+Repeat last week + region buffers,0.74,69566,99.36,71.553,weekly
+Repeat last week + region buffers,0.76,70332,99.391,73.441,weekly
+Repeat last week + region buffers,0.78,71098,99.422,75.33,weekly
+Repeat last week + region buffers,0.8,71858,99.458,77.205,weekly
+Repeat last week + region buffers,0.82,72629,99.483,79.106,weekly
+Repeat last week + region buffers,0.84,73426,99.496,81.071,weekly
+Repeat last week + region buffers,0.86,74187,99.527,82.948,weekly
+Repeat last week + region buffers,0.88,74950,99.543,84.83,weekly
+Repeat last week + region buffers,0.9,75741,99.563,86.78,weekly
+Repeat last week + region buffers,0.92,76520,99.586,88.701,weekly
+Repeat last week + region buffers,0.94,77285,99.607,90.588,weekly
+Repeat last week + region buffers,0.96,78060,99.623,92.499,weekly
+Repeat last week + region buffers,0.98,78816,99.635,94.363,weekly
+Repeat last week + region buffers,1,79587,99.651,96.265,weekly
+Forecast + region buffers,-0.3,29743,72.684,-26.653,weekly
+Forecast + region buffers,-0.28,30589,74.583,-24.566,weekly
+Forecast + region buffers,-0.26,31412,76.446,-22.537,weekly
+Forecast + region buffers,-0.24,32134,78.022,-20.756,weekly
+Forecast + region buffers,-0.22,32865,79.642,-18.954,weekly
+Forecast + region buffers,-0.2,33614,81.181,-17.107,weekly
+Forecast + region buffers,-0.18,34455,82.918,-15.033,weekly
+Forecast + region buffers,-0.16,35233,84.442,-13.114,weekly
+Forecast + region buffers,-0.14,36080,85.963,-11.025,weekly
+Forecast + region buffers,-0.12,36866,87.341,-9.087,weekly
+Forecast + region buffers,-0.1,37636,88.601,-7.1881,weekly
+Forecast + region buffers,-0.08,38331,89.619,-5.4742,weekly
+Forecast + region buffers,-0.06,39145,90.721,-3.4669,weekly
+Forecast + region buffers,-0.04,39977,91.823,-1.4151,weekly
+Forecast + region buffers,-0.02,40726,92.654,0.43193,weekly
+Forecast + region buffers,2.7756e-16,41517,93.457,2.3826,weekly
+Forecast + region buffers,0.02,42290,94.214,4.2888,weekly
+Forecast + region buffers,0.04,43139,94.908,6.3825,weekly
+Forecast + region buffers,0.06,43899,95.447,8.2567,weekly
+Forecast + region buffers,0.08,44625,95.955,10.047,weekly
+Forecast + region buffers,0.1,45410,96.42,11.983,weekly
+Forecast + region buffers,0.12,46243,96.81,14.037,weekly
+Forecast + region buffers,0.14,47043,97.141,16.01,weekly
+Forecast + region buffers,0.16,47826,97.468,17.941,weekly
+Forecast + region buffers,0.18,48527,97.701,19.67,weekly
+Forecast + region buffers,0.2,49286,97.964,21.541,weekly
+Forecast + region buffers,0.22,50101,98.199,23.551,weekly
+Forecast + region buffers,0.24,50914,98.41,25.556,weekly
+Forecast + region buffers,0.26,51718,98.621,27.539,weekly
+Forecast + region buffers,0.28,52545,98.782,29.578,weekly
+Forecast + region buffers,0.3,53325,98.92,31.502,weekly
+Forecast + region buffers,0.32,54070,99.009,33.339,weekly
+Forecast + region buffers,0.34,54832,99.125,35.218,weekly
+Forecast + region buffers,0.36,55591,99.195,37.09,weekly
+Forecast + region buffers,0.38,56348,99.294,38.956,weekly
+Forecast + region buffers,0.4,57162,99.371,40.964,weekly
+Forecast + region buffers,0.42,57965,99.435,42.944,weekly
+Forecast + region buffers,0.44,58758,99.477,44.9,weekly
+Forecast + region buffers,0.46,59520,99.514,46.779,weekly
+Forecast + region buffers,0.48,60314,99.573,48.737,weekly
+Forecast + region buffers,0.5,61104,99.618,50.685,weekly
+Forecast + region buffers,0.52,61865,99.652,52.562,weekly
+Forecast + region buffers,0.54,62662,99.687,54.527,weekly
+Forecast + region buffers,0.56,63454,99.708,56.48,weekly
+Forecast + region buffers,0.58,64217,99.72,58.362,weekly
+Forecast + region buffers,0.6,64993,99.744,60.275,weekly
+Forecast + region buffers,0.62,65811,99.769,62.293,weekly
+Forecast + region buffers,0.64,66624,99.782,64.297,weekly
+Forecast + region buffers,0.66,67387,99.8,66.179,weekly
+Forecast + region buffers,0.68,68145,99.815,68.048,weekly
+Forecast + region buffers,0.7,68938,99.819,70.004,weekly
+Forecast + region buffers,0.72,69725,99.834,71.945,weekly
+Forecast + region buffers,0.74,70505,99.844,73.868,weekly
+Forecast + region buffers,0.76,71277,99.852,75.772,weekly
+Forecast + region buffers,0.78,72029,99.859,77.626,weekly
+Forecast + region buffers,0.8,72846,99.878,79.641,weekly
+Forecast + region buffers,0.82,73615,99.893,81.538,weekly
+Forecast + region buffers,0.84,74389,99.898,83.446,weekly
+Forecast + region buffers,0.86,75175,99.903,85.385,weekly
+Forecast + region buffers,0.88,75966,99.908,87.335,weekly
+Forecast + region buffers,0.9,76731,99.908,89.222,weekly
+Forecast + region buffers,0.92,77559,99.914,91.264,weekly
+Forecast + region buffers,0.94,78316,99.918,93.13,weekly
+Forecast + region buffers,0.96,79094,99.927,95.049,weekly
+Forecast + region buffers,0.98,79883,99.932,96.995,weekly
+Forecast + region buffers,1,80695,99.936,98.997,weekly
+Forecast + floating pool,0,39178,90.898,-3.3855,weekly
+Forecast + floating pool,0.01,39976,92.286,-1.4176,weekly
+Forecast + floating pool,0.02,40387,92.939,-0.40406,weekly
+Forecast + floating pool,0.03,40685,93.365,0.33082,weekly
+Forecast + floating pool,0.04,41139,93.931,1.4504,weekly
+Forecast + floating pool,0.05,41535,94.398,2.427,weekly
+Forecast + floating pool,0.06,41874,94.758,3.2629,weekly
+Forecast + floating pool,0.07,42310,95.17,4.3381,weekly
+Forecast + floating pool,0.08,42703,95.556,5.3073,weekly
+Forecast + floating pool,0.09,43092,95.867,6.2666,weekly
+Forecast + floating pool,0.1,43467,96.148,7.1913,weekly
+Forecast + floating pool,0.11,43892,96.466,8.2394,weekly
+Forecast + floating pool,0.12,44211,96.684,9.0261,weekly
+Forecast + floating pool,0.13,44703,96.95,10.239,weekly
+Forecast + floating pool,0.14,45019,97.128,11.019,weekly
+Forecast + floating pool,0.15,45463,97.328,12.114,weekly
+Forecast + floating pool,0.16,45810,97.519,12.969,weekly
+Forecast + floating pool,0.17,46229,97.695,14.003,weekly
+Forecast + floating pool,0.18,46614,97.841,14.952,weekly
+Forecast + floating pool,0.19,46987,97.967,15.872,weekly
+Forecast + floating pool,0.2,47328,98.089,16.713,weekly
+Forecast + floating pool,0.21,47798,98.238,17.872,weekly
+Forecast + floating pool,0.22,48174,98.357,18.799,weekly
+Forecast + floating pool,0.23,48600,98.48,19.85,weekly
+Forecast + floating pool,0.24,48944,98.606,20.698,weekly
+Forecast + floating pool,0.25,49285,98.671,21.539,weekly
+Forecast + floating pool,0.26,49749,98.771,22.683,weekly
+Forecast + floating pool,0.27,50187,98.881,23.763,weekly
+Forecast + floating pool,0.28,50530,98.938,24.609,weekly
+Forecast + floating pool,0.29,50913,99.021,25.553,weekly
+Forecast + floating pool,0.3,51288,99.084,26.478,weekly
+Forecast + floating pool,0.31,51724,99.162,27.553,weekly
+Forecast + floating pool,0.32,52081,99.224,28.434,weekly
+Forecast + floating pool,0.33,52506,99.281,29.482,weekly
+Forecast + floating pool,0.34,52903,99.348,30.461,weekly
+Forecast + floating pool,0.35,53273,99.382,31.373,weekly
+Forecast + floating pool,0.36,53648,99.446,32.298,weekly
+Forecast + floating pool,0.37,54099,99.495,33.41,weekly
+Forecast + floating pool,0.38,54422,99.523,34.207,weekly
+Forecast + floating pool,0.39,54845,99.564,35.25,weekly
+Forecast + floating pool,0.4,55161,99.575,36.029,weekly
+Forecast + floating pool,0.41,55652,99.63,37.24,weekly
+Forecast + floating pool,0.42,56015,99.649,38.135,weekly
+Forecast + floating pool,0.43,56440,99.674,39.183,weekly
+Forecast + floating pool,0.44,56800,99.704,40.071,weekly
+Forecast + floating pool,0.45,57193,99.727,41.04,weekly
+Forecast + floating pool,0.46,57558,99.739,41.94,weekly
+Forecast + floating pool,0.47,58007,99.769,43.048,weekly
+Forecast + floating pool,0.48,58345,99.784,43.881,weekly
+Forecast + floating pool,0.49,58769,99.798,44.927,weekly
+Forecast + floating pool,0.5,58986,99.81,45.462,weekly
+Forecast + floating pool,0.51,59563,99.828,46.885,weekly
+Forecast + floating pool,0.52,59939,99.838,47.812,weekly
+Forecast + floating pool,0.53,60325,99.851,48.764,weekly
+Forecast + floating pool,0.54,60742,99.867,49.792,weekly
+Forecast + floating pool,0.55,61119,99.867,50.722,weekly
+Forecast + floating pool,0.56,61484,99.878,51.622,weekly
+Forecast + floating pool,0.57,61892,99.884,52.628,weekly
+Forecast + floating pool,0.58,62285,99.892,53.597,weekly
+Forecast + floating pool,0.59,62680,99.9,54.571,weekly
+Forecast + floating pool,0.6,62985,99.901,55.324,weekly
+Repeat last week + region buffers,-0.3,29424,71.185,-27.439,daily
+Repeat last week + region buffers,-0.28,30187,72.818,-25.558,daily
+Repeat last week + region buffers,-0.26,30968,74.499,-23.632,daily
+Repeat last week + region buffers,-0.24,31745,76.113,-21.716,daily
+Repeat last week + region buffers,-0.22,32483,77.594,-19.896,daily
+Repeat last week + region buffers,-0.2,33258,79.11,-17.984,daily
+Repeat last week + region buffers,-0.18,34032,80.6,-16.076,daily
+Repeat last week + region buffers,-0.16,34823,82.033,-14.125,daily
+Repeat last week + region buffers,-0.14,35593,83.36,-12.226,daily
+Repeat last week + region buffers,-0.12,36349,84.554,-10.362,daily
+Repeat last week + region buffers,-0.1,37093,85.689,-8.5272,daily
+Repeat last week + region buffers,-0.08,37874,86.832,-6.6012,daily
+Repeat last week + region buffers,-0.06,38660,87.961,-4.6629,daily
+Repeat last week + region buffers,-0.04,39450,88.954,-2.7147,daily
+Repeat last week + region buffers,-0.02,40219,89.837,-0.81835,daily
+Repeat last week + region buffers,2.7756e-16,40994,90.648,1.0928,daily
+Repeat last week + region buffers,0.02,41785,91.479,3.0435,daily
+Repeat last week + region buffers,0.04,42531,92.167,4.8831,daily
+Repeat last week + region buffers,0.06,43292,92.813,6.7598,daily
+Repeat last week + region buffers,0.08,44073,93.403,8.6858,daily
+Repeat last week + region buffers,0.1,44841,93.917,10.58,daily
+Repeat last week + region buffers,0.12,45632,94.414,12.53,daily
+Repeat last week + region buffers,0.14,46366,94.882,14.34,daily
+Repeat last week + region buffers,0.16,47139,95.265,16.247,daily
+Repeat last week + region buffers,0.18,47933,95.682,18.205,daily
+Repeat last week + region buffers,0.2,48716,96.024,20.136,daily
+Repeat last week + region buffers,0.22,49490,96.329,22.044,daily
+Repeat last week + region buffers,0.24,50253,96.612,23.926,daily
+Repeat last week + region buffers,0.26,50982,96.841,25.724,daily
+Repeat last week + region buffers,0.28,51793,97.086,27.724,daily
+Repeat last week + region buffers,0.3,52539,97.276,29.563,daily
+Repeat last week + region buffers,0.32,53340,97.478,31.539,daily
+Repeat last week + region buffers,0.34,54137,97.693,33.504,daily
+Repeat last week + region buffers,0.36,54869,97.859,35.309,daily
+Repeat last week + region buffers,0.38,55652,98.042,37.24,daily
+Repeat last week + region buffers,0.4,56466,98.167,39.247,daily
+Repeat last week + region buffers,0.42,57206,98.275,41.072,daily
+Repeat last week + region buffers,0.44,57996,98.398,43.02,daily
+Repeat last week + region buffers,0.46,58732,98.512,44.835,daily
+Repeat last week + region buffers,0.48,59512,98.614,46.759,daily
+Repeat last week + region buffers,0.5,60269,98.69,48.626,daily
+Repeat last week + region buffers,0.52,61073,98.778,50.608,daily
+Repeat last week + region buffers,0.54,61858,98.867,52.544,daily
+Repeat last week + region buffers,0.56,62591,98.926,54.352,daily
+Repeat last week + region buffers,0.58,63358,99.004,56.243,daily
+Repeat last week + region buffers,0.6,64147,99.073,58.189,daily
+Repeat last week + region buffers,0.62,64892,99.119,60.026,daily
+Repeat last week + region buffers,0.64,65706,99.156,62.034,daily
+Repeat last week + region buffers,0.66,66491,99.214,63.969,daily
+Repeat last week + region buffers,0.68,67255,99.25,65.853,daily
+Repeat last week + region buffers,0.7,68019,99.3,67.738,daily
+Repeat last week + region buffers,0.72,68787,99.341,69.631,daily
+Repeat last week + region buffers,0.74,69566,99.36,71.553,daily
+Repeat last week + region buffers,0.76,70332,99.391,73.441,daily
+Repeat last week + region buffers,0.78,71098,99.422,75.33,daily
+Repeat last week + region buffers,0.8,71858,99.458,77.205,daily
+Repeat last week + region buffers,0.82,72629,99.483,79.106,daily
+Repeat last week + region buffers,0.84,73426,99.496,81.071,daily
+Repeat last week + region buffers,0.86,74187,99.527,82.948,daily
+Repeat last week + region buffers,0.88,74950,99.543,84.83,daily
+Repeat last week + region buffers,0.9,75741,99.563,86.78,daily
+Repeat last week + region buffers,0.92,76520,99.586,88.701,daily
+Repeat last week + region buffers,0.94,77285,99.607,90.588,daily
+Repeat last week + region buffers,0.96,78060,99.623,92.499,daily
+Repeat last week + region buffers,0.98,78816,99.635,94.363,daily
+Repeat last week + region buffers,1,79587,99.651,96.265,daily
+Forecast + region buffers,-0.3,30645,74.888,-24.428,daily
+Forecast + region buffers,-0.28,31446,76.722,-22.453,daily
+Forecast + region buffers,-0.26,32236,78.529,-20.505,daily
+Forecast + region buffers,-0.24,33075,80.397,-18.436,daily
+Forecast + region buffers,-0.22,33894,82.19,-16.416,daily
+Forecast + region buffers,-0.2,34684,83.836,-14.468,daily
+Forecast + region buffers,-0.18,35430,85.351,-12.628,daily
+Forecast + region buffers,-0.16,36281,87.027,-10.53,daily
+Forecast + region buffers,-0.14,37122,88.571,-8.4557,daily
+Forecast + region buffers,-0.12,37935,89.949,-6.4508,daily
+Forecast + region buffers,-0.1,38695,91.074,-4.5766,daily
+Forecast + region buffers,-0.08,39498,92.271,-2.5964,daily
+Forecast + region buffers,-0.06,40277,93.302,-0.67532,daily
+Forecast + region buffers,-0.04,41147,94.299,1.4701,daily
+Forecast + region buffers,-0.02,41964,95.086,3.4849,daily
+Forecast + region buffers,2.7756e-16,42801,95.829,5.549,daily
+Forecast + region buffers,0.02,43549,96.437,7.3936,daily
+Forecast + region buffers,0.04,44361,96.973,9.396,daily
+Forecast + region buffers,0.06,45200,97.474,11.465,daily
+Forecast + region buffers,0.08,45986,97.811,13.403,daily
+Forecast + region buffers,0.1,46779,98.174,15.359,daily
+Forecast + region buffers,0.12,47601,98.437,17.386,daily
+Forecast + region buffers,0.14,48395,98.664,19.344,daily
+Forecast + region buffers,0.16,49237,98.853,21.42,daily
+Forecast + region buffers,0.18,50039,99.062,23.398,daily
+Forecast + region buffers,0.2,50814,99.184,25.309,daily
+Forecast + region buffers,0.22,51636,99.294,27.336,daily
+Forecast + region buffers,0.24,52454,99.415,29.354,daily
+Forecast + region buffers,0.26,53252,99.486,31.322,daily
+Forecast + region buffers,0.28,54025,99.562,33.228,daily
+Forecast + region buffers,0.3,54888,99.632,35.356,daily
+Forecast + region buffers,0.32,55642,99.686,37.215,daily
+Forecast + region buffers,0.34,56479,99.73,39.279,daily
+Forecast + region buffers,0.36,57344,99.765,41.413,daily
+Forecast + region buffers,0.38,58115,99.791,43.314,daily
+Forecast + region buffers,0.4,58894,99.803,45.235,daily
+Forecast + region buffers,0.42,59707,99.823,47.24,daily
+Forecast + region buffers,0.44,60547,99.835,49.311,daily
+Forecast + region buffers,0.46,61340,99.86,51.267,daily
+Forecast + region buffers,0.48,62148,99.877,53.259,daily
+Forecast + region buffers,0.5,62953,99.889,55.245,daily
+Forecast + region buffers,0.52,63754,99.9,57.22,daily
+Forecast + region buffers,0.54,64576,99.912,59.247,daily
+Forecast + region buffers,0.56,65341,99.912,61.133,daily
+Forecast + region buffers,0.58,66183,99.919,63.21,daily
+Forecast + region buffers,0.6,66967,99.93,65.143,daily
+Forecast + region buffers,0.62,67788,99.935,67.168,daily
+Forecast + region buffers,0.64,68563,99.937,69.079,daily
+Forecast + region buffers,0.66,69420,99.939,71.192,daily
+Forecast + region buffers,0.68,70235,99.94,73.202,daily
+Forecast + region buffers,0.7,71030,99.944,75.163,daily
+Forecast + region buffers,0.72,71837,99.949,77.153,daily
+Forecast + region buffers,0.74,72659,99.951,79.18,daily
+Forecast + region buffers,0.76,73468,99.952,81.175,daily
+Forecast + region buffers,0.78,74292,99.954,83.207,daily
+Forecast + region buffers,0.8,75037,99.954,85.044,daily
+Forecast + region buffers,0.82,75874,99.956,87.108,daily
+Forecast + region buffers,0.84,76674,99.959,89.081,daily
+Forecast + region buffers,0.86,77472,99.96,91.049,daily
+Forecast + region buffers,0.88,78270,99.965,93.017,daily
+Forecast + region buffers,0.9,79124,99.966,95.123,daily
+Forecast + region buffers,0.92,79888,99.968,97.007,daily
+Forecast + region buffers,0.94,80697,99.968,99.002,daily
+Forecast + region buffers,0.96,81507,99.968,101,daily
+Forecast + region buffers,0.98,82330,99.968,103.03,daily
+Forecast + region buffers,1,83180,99.968,105.13,daily
+Forecast + floating pool,0,40381,93.524,-0.41886,daily
+Forecast + floating pool,0.01,41180,94.83,1.5515,daily
+Forecast + floating pool,0.02,41608,95.441,2.607,daily
+Forecast + floating pool,0.03,41939,95.823,3.4232,daily
+Forecast + floating pool,0.04,42395,96.306,4.5477,daily
+Forecast + floating pool,0.05,42775,96.639,5.4848,daily
+Forecast + floating pool,0.06,43170,96.974,6.4589,daily
+Forecast + floating pool,0.07,43600,97.277,7.5193,daily
+Forecast + floating pool,0.08,43993,97.538,8.4885,daily
+Forecast + floating pool,0.09,44413,97.768,9.5242,daily
+Forecast + floating pool,0.1,44774,97.983,10.414,daily
+Forecast + floating pool,0.11,45225,98.201,11.527,daily
+Forecast + floating pool,0.12,45588,98.354,12.422,daily
+Forecast + floating pool,0.13,46056,98.528,13.576,daily
+Forecast + floating pool,0.14,46404,98.657,14.434,daily
+Forecast + floating pool,0.15,46827,98.772,15.477,daily
+Forecast + floating pool,0.16,47209,98.889,16.419,daily
+Forecast + floating pool,0.17,47667,99.006,17.549,daily
+Forecast + floating pool,0.18,48028,99.082,18.439,daily
+Forecast + floating pool,0.19,48448,99.174,19.475,daily
+Forecast + floating pool,0.2,48759,99.24,20.242,daily
+Forecast + floating pool,0.21,49273,99.329,21.509,daily
+Forecast + floating pool,0.22,49650,99.402,22.439,daily
+Forecast + floating pool,0.23,50065,99.453,23.462,daily
+Forecast + floating pool,0.24,50441,99.52,24.39,daily
+Forecast + floating pool,0.25,50777,99.558,25.218,daily
+Forecast + floating pool,0.26,51278,99.624,26.454,daily
+Forecast + floating pool,0.27,51694,99.67,27.479,daily
+Forecast + floating pool,0.28,52069,99.706,28.404,daily
+Forecast + floating pool,0.29,52465,99.745,29.381,daily
+Forecast + floating pool,0.3,52850,99.776,30.33,daily
+Forecast + floating pool,0.31,53307,99.807,31.457,daily
+Forecast + floating pool,0.32,53664,99.832,32.338,daily
+Forecast + floating pool,0.33,54112,99.856,33.442,daily
+Forecast + floating pool,0.34,54513,99.877,34.431,daily
+Forecast + floating pool,0.35,54888,99.891,35.356,daily
+Forecast + floating pool,0.36,55301,99.906,36.374,daily
+Forecast + floating pool,0.37,55714,99.918,37.393,daily
+Forecast + floating pool,0.38,56104,99.93,38.355,daily
+Forecast + floating pool,0.39,56537,99.939,39.422,daily
+Forecast + floating pool,0.4,56846,99.943,40.184,daily
+Forecast + floating pool,0.41,57338,99.951,41.398,daily
+Forecast + floating pool,0.42,57737,99.959,42.382,daily
+Forecast + floating pool,0.43,58155,99.963,43.413,daily
+Forecast + floating pool,0.44,58521,99.963,44.315,daily
+Forecast + floating pool,0.45,58934,99.964,45.334,daily
+Forecast + floating pool,0.46,59334,99.968,46.32,daily
+Forecast + floating pool,0.47,59779,99.969,47.417,daily
+Forecast + floating pool,0.48,60130,99.97,48.283,daily
+Forecast + floating pool,0.49,60546,99.97,49.309,daily
+Forecast + floating pool,0.5,60765,99.97,49.849,daily
+Forecast + floating pool,0.51,61395,99.973,51.402,daily
+Forecast + floating pool,0.52,61770,99.973,52.327,daily
+Forecast + floating pool,0.53,62162,99.975,53.294,daily
+Forecast + floating pool,0.54,62583,99.975,54.332,daily
+Forecast + floating pool,0.55,62966,99.978,55.277,daily
+Forecast + floating pool,0.56,63379,99.978,56.295,daily
+Forecast + floating pool,0.57,63786,99.978,57.299,daily
+Forecast + floating pool,0.58,64180,99.98,58.27,daily
+Forecast + floating pool,0.59,64603,99.982,59.314,daily
+Forecast + floating pool,0.6,64915,99.983,60.083,daily

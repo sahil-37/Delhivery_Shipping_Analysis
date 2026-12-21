@@ -1,0 +1,9 @@
+timing,cities,plan,saving_pct,lo,hi
+weekly,without Chongqing,Forecast + region buffers,9.3333,6.2286,12.072
+weekly,without Chongqing,Forecast + floating pool,13.042,9.7789,15.174
+weekly,all,Forecast + region buffers,10.542,5.8402,13.907
+weekly,all,Forecast + floating pool,13.466,8.9872,16.764
+daily,without Chongqing,Forecast + region buffers,13.79,9.3476,17.622
+daily,without Chongqing,Forecast + floating pool,16.117,11.451,19.818
+daily,all,Forecast + region buffers,17.496,12.518,21.111
+daily,all,Forecast + floating pool,19.886,14.724,23.349

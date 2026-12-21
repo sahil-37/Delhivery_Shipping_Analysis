@@ -1,0 +1,118 @@
+{
+  "data": {
+    "raw_rows": 144867,
+    "legs": 26369,
+    "trips": 14817,
+    "hubs": 1657,
+    "corridors": 2783,
+    "first_day": "2018-09-12",
+    "last_day": "2018-10-03",
+    "arrival_spread_max_min": 0.9993453833333333,
+    "part_sum_error_max_min": 0.9423073333333285,
+    "legs_missing_hub_name": 146,
+    "legs_speed_over_100kmh": 47,
+    "legs_faster_than_estimate_pct": 1.467632447191778,
+    "old_trips_dropped_round": 1838,
+    "old_trips_ambiguous": 369,
+    "old_unit_bug_trips_pct": 16.35283795640143,
+    "train_legs": 18948,
+    "test_legs": 7421
+  },
+  "models_converged": true,
+  "residuals": {
+    "drive": {
+      "skew": 1.367316229341685,
+      "excess_kurtosis": 8.90982186280583,
+      "beyond_3sd_pct": 1.9492585991125946,
+      "spread_lowest_decile": 0.19932166377019914,
+      "spread_highest_decile": 0.4828537896873559
+    },
+    "wait_before": {
+      "skew": -1.037503892029985,
+      "excess_kurtosis": 4.095179767665102,
+      "beyond_3sd_pct": 1.7065493571997423,
+      "spread_lowest_decile": 0.5409408728602964,
+      "spread_highest_decile": 0.5941071127255608
+    },
+    "wait_after": {
+      "skew": 0.4294819882924854,
+      "excess_kurtosis": 1.8896974751979645,
+      "beyond_3sd_pct": 1.0656452652736168,
+      "spread_lowest_decile": 0.31091292517952707,
+      "spread_highest_decile": 0.9833698868424358
+    }
+  },
+  "ranking": [
+    {
+      "outcome": "wait_before",
+      "level": "origin",
+      "places": 1425,
+      "eligible": 589,
+      "flagged": 16,
+      "rank_corr_heldout": 0.4996709523267721,
+      "flagged_checked": 10,
+      "flagged_still_worse_pct": 90.0,
+      "flagged_still_20pct_worse_pct": 80.0,
+      "others_20pct_worse_pct": 36.986301369863014,
+      "test_hours_all": 8012.720077490833,
+      "test_hours_flagged": 742.7345572152777,
+      "recoverable_hours": 383.3816446751017,
+      "recoverable_top10_hours": 364.7589589780511
+    },
+    {
+      "outcome": "wait_after",
+      "level": "dest",
+      "places": 1409,
+      "eligible": 594,
+      "flagged": 23,
+      "rank_corr_heldout": 0.49116394599220997,
+      "flagged_checked": 18,
+      "flagged_still_worse_pct": 100.0,
+      "flagged_still_20pct_worse_pct": 94.44444444444444,
+      "others_20pct_worse_pct": 22.65625,
+      "test_hours_all": 4243.628011271945,
+      "test_hours_flagged": 1120.8837612983334,
+      "recoverable_hours": 600.9626496976407,
+      "recoverable_top10_hours": 472.74404791490184
+    },
+    {
+      "outcome": "drive",
+      "level": "corridor",
+      "places": 2508,
+      "eligible": 788,
+      "flagged": 58,
+      "rank_corr_heldout": 0.8827332633610726,
+      "flagged_checked": 33,
+      "flagged_still_worse_pct": 100.0,
+      "flagged_still_20pct_worse_pct": 84.84848484848484,
+      "others_20pct_worse_pct": 9.90566037735849,
+      "test_hours_all": 22580.7,
+      "test_hours_flagged": 978.4499999999999,
+      "recoverable_hours": 448.68334607708266,
+      "recoverable_top10_hours": 283.7266879359188
+    }
+  ],
+  "network_shift_pct": {
+    "wait_before": 16.857535099475136,
+    "wait_after": -2.13283813410702,
+    "drive": -1.6548730277845936,
+    "elapsed": 2.5367028876646844
+  },
+  "wait_before_percentiles_min": {
+    "training": {
+      "p10": 1.5703426916666599,
+      "p25": 12.227980016666663,
+      "p50": 27.94107700000012,
+      "p75": 78.91759305416666,
+      "p90": 171.7151065
+    },
+    "held_out": {
+      "p10": 6.572670316666664,
+      "p25": 15.60841164999999,
+      "p50": 30.423904033333358,
+      "p75": 75.31452936666666,
+      "p90": 166.89285948333293
+    }
+  },
+  "test_week_trip_hours": 41447.229613135554
+}

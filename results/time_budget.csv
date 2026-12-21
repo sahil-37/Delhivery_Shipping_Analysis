@@ -1,0 +1,7 @@
+part,hours,share_pct
+Routing estimate,3.986e+04,26.6
+Driving over the estimate,4.834e+04,32.26
+Waiting before the first leg,1.466e+04,9.78
+Waiting before departure,2.891e+04,19.29
+Waiting after arrival,1.42e+04,9.478
+Between legs,3893,2.598

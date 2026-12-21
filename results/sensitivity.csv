@@ -1,0 +1,6 @@
+outcome,change,level,rank_correlation,location_share_pct
+drive,Drop fastest and slowest 1% of legs,corridor,0.9775,48.19
+wait_before,Add 1 min before the log instead of 5,origin,0.9871,28.17
+wait_before,Add 15 min before the log instead of 5,origin,0.9899,27.61
+wait_after,Add 1 min before the log instead of 5,dest,0.9903,38.16
+wait_after,Add 15 min before the log instead of 5,dest,0.9888,43.62

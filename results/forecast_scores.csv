@@ -1,0 +1,10 @@
+outcome,model,mae_min,median_ape_pct,within_20pct,bias_min,mae_cut_vs_multiplier_pct,cut_lo,cut_hi
+drive,Routing estimate as is,107.8,50,6.589,-107.4,-119.8,-139.4,-101.6
+drive,Estimate x one multiplier,49.04,22.81,45.6,-20.81,0,0,0
+drive,Leg features only,49.91,23.24,44.25,-13.53,-1.784,-6.181,2.524
+drive,Leg features + hub and corridor effects,36.1,15.67,58.5,-6.539,26.37,21.57,30.93
+drive,"Gradient boosting, same inputs",32.84,13.31,63.68,-11.03,33.03,29.42,36.61
+elapsed,Estimate x one multiplier,134.8,38.15,27.14,-6.42,0,0,0
+elapsed,Leg features only,93.21,26.99,39.55,-36.97,30.85,26.05,35.56
+elapsed,Leg features + hub and corridor effects,57.34,14.66,61.25,-17.91,57.46,53.88,60.86
+elapsed,"Gradient boosting, same inputs",56.51,14.68,62.15,-20.72,58.08,54.44,61.64
